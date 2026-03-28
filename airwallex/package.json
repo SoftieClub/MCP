@@ -1,0 +1,23 @@
+{
+  "name": "airwallex-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for Airwallex API",
+  "bin": {
+    "airwallex-mcp": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
